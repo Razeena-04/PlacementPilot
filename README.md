@@ -5,6 +5,7 @@ A modern full-stack **Campus Placement Management System** built using **React, 
 This project simplifies the placement process for students and college administrators, with eligibility checking, application tracking, role-based dashboards, and database-level security.
 
 🔗 **Live Demo:** [placement-pilot-woad-xi.vercel.app](https://placement-pilot-woad-xi.vercel.app/)
+
 💻 **GitHub:** [Razeena-04/PlacementPilot](https://github.com/Razeena-04/PlacementPilot)
 
 ---
@@ -181,6 +182,7 @@ This project was created to:
 ## 👩‍💻 Author
 
 **Razeena R**
+
 B.Tech Artificial Intelligence and Data Science
 
 🐙 GitHub: [@Razeena-04](https://github.com/Razeena-04)
